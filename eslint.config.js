@@ -13,6 +13,7 @@ export default ts({
   react: true,
   regexp: true,
   stylistic: true,
+  tailwindcss: true,
   test: true,
   toml: true,
   typescript: true,

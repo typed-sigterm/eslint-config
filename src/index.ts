@@ -1,6 +1,7 @@
 import antfu from '@antfu/eslint-config';
 import convex from '@convex-dev/eslint-plugin';
 import autocorrect from 'eslint-plugin-autocorrect';
+import tailwindcss from 'eslint-plugin-better-tailwindcss';
 
 type AntfuOptions = NonNullable<Parameters<typeof antfu>[0]>;
 type AntfuUserConfig = Parameters<typeof antfu> extends [options?: infer _Options, ...userConfigs: infer UserConfigs]
@@ -24,6 +25,12 @@ type Factory = (
      * @default false
      */
     convex?: boolean
+    /**
+     * Enable Better Tailwind CSS support.
+     *
+     * @default true
+     */
+    tailwindcss?: boolean
   },
   ...userConfigs: AntfuUserConfig[]
 ) => ReturnType<typeof antfu>;
@@ -72,6 +79,9 @@ const factory: Factory = (options, ...userConfigs) => {
   if (options?.convex) {
     configs.push(...convex.configs.recommended);
   }
+
+  if (options?.tailwindcss ?? true)
+    configs.push(tailwindcss.configs['recommended-error']);
 
   return antfu(options ?? {}, ...configs, ...userConfigs);
 };

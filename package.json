@@ -37,7 +37,8 @@
     }
   },
   "dependencies": {
-    "eslint-plugin-autocorrect": "^0.3.0"
+    "eslint-plugin-autocorrect": "^0.3.0",
+    "eslint-plugin-better-tailwindcss": "^4.11.0"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
