@@ -2,9 +2,12 @@
 name = "eslint-config"
 compatibility_date = "2026-11-29"
 workers_dev = true
+preview_urls = true
 
 [assets]
 directory = ".eslint-config-inspector"
+
+[previews]
 
 [route]
 pattern = "eslint-config.by-ts.top"

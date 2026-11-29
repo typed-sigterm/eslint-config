@@ -24,7 +24,7 @@
   },
   "scripts": {
     "build": "tsdown",
-    "inspector:build": "eslint-config-inspector build",
+    "inspector:build": "eslint-config-inspector build --outDir .eslint-config-inspector",
     "lint": "eslint ."
   },
   "peerDependencies": {
