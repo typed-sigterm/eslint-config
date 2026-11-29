@@ -26,3 +26,4 @@ logs
 !.vscode/extensions.json
 
 .eslint-config-inspector
+.wrangler

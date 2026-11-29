@@ -1,0 +1,11 @@
+"$schema" = "./node_modules/wrangler/config-schema.json"
+name = "eslint-config"
+compatibility_date = "2026-11-29"
+workers_dev = true
+
+[assets]
+directory = ".eslint-config-inspector"
+
+[route]
+pattern = "eslint-config.by-ts.top"
+custom_domain = true
