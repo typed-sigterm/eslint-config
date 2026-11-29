@@ -8,6 +8,7 @@ Anything from [`@antfu/eslint-config`](https://github.com/antfu/eslint-config) e
 - Allows type and value identifiers to share the same name
 - Allows JSDoc `@property` `@returns` to be without description
 - [AutoCorrect](https://github.com/huacnlee/autocorrect) - improve copywriting, correct spaces, words, and punctuations between CJK (Chinese, Japanese, Korean)
+- [Better Tailwind CSS](https://npmx.dev/package/eslint-plugin-better-tailwindcss)
 
 Correct example:
 

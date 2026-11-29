@@ -18,7 +18,6 @@ export default ts({
   toml: true,
   typescript: true,
   unicorn: true,
-  unocss: true,
   vue: true,
   yaml: true,
 });
