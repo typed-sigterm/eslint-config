@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.0 (2026-11-29)
+
+### 🚀 Features
+
+- Add Tailwind CSS support via `eslint-plugin-better-tailwindcss` and enabled by default
+
 ## 1.7.1 (2026-02-14)
 
 ### 🩹 Bug Fixes
