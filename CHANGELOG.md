@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.8.1 (2026-11-29)
+
+### 🩹 Bug Fixes
+
+- Enable `eslint-plugin-better-tailwindcss` by default only when `tailwindcss` is installed
+
+### 🏡 Other Changes
+
+- Update peer dependency `@convex-dev/eslint-plugin` to `^6.0.0`
+
 ## 1.8.0 (2026-11-29)
 
 ### 🚀 Features

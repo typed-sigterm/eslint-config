@@ -2,6 +2,7 @@ import antfu from '@antfu/eslint-config';
 import convex from '@convex-dev/eslint-plugin';
 import autocorrect from 'eslint-plugin-autocorrect';
 import tailwindcss from 'eslint-plugin-better-tailwindcss';
+import { isPackageExists } from 'local-pkg';
 
 type AntfuOptions = NonNullable<Parameters<typeof antfu>[0]>;
 type AntfuUserConfig = Parameters<typeof antfu> extends [options?: infer _Options, ...userConfigs: infer UserConfigs]
@@ -65,9 +66,7 @@ const factory: Factory = (options, ...userConfigs) => {
   if (options?.autocorrect ?? true) {
     configs.push({
       name: 'typed-sigterm/autocorrect/setup',
-      plugins: {
-        autocorrect,
-      },
+      plugins: { autocorrect },
     }, {
       name: 'typed-sigterm/autocorrect/rules',
       rules: {
@@ -77,11 +76,18 @@ const factory: Factory = (options, ...userConfigs) => {
   }
 
   if (options?.convex) {
-    configs.push(...convex.configs.recommended);
+    configs.push({
+      ...convex.configs.recommended[0],
+      name: 'typed-sigterm/convex',
+    });
   }
 
-  if (options?.tailwindcss ?? true)
-    configs.push(tailwindcss.configs['recommended-error']);
+  if (options?.tailwindcss ?? isPackageExists('tailwindcss')) {
+    configs.push({
+      ...tailwindcss.configs['recommended-error'],
+      name: 'typed-sigterm/tailwindcss',
+    });
+  }
 
   return antfu(options ?? {}, ...configs, ...userConfigs);
 };
