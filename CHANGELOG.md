@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.2 (2026-12-06)
+
+### 🩹 Bug Fixes
+
+- Don't require installing optional dependencies for `tailwindcss` and `convex` configs
+
 ## 1.8.1 (2026-11-29)
 
 ### 🩹 Bug Fixes

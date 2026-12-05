@@ -1,7 +1,7 @@
 {
   "name": "@typed-sigterm/eslint-config",
   "type": "module",
-  "version": "1.8.1",
+  "version": "1.8.2",
   "description": "Typed SIGTERM's ESLint config.",
   "author": "Typed SIGTERM",
   "license": "MIT",
@@ -29,16 +29,19 @@
   },
   "peerDependencies": {
     "@antfu/eslint-config": ">= 4.0.0",
-    "@convex-dev/eslint-plugin": "^6.0.0"
+    "@convex-dev/eslint-plugin": "^6.0.0",
+    "eslint-plugin-autocorrect": "^0.3.0",
+    "eslint-plugin-better-tailwindcss": "^4.11.0"
   },
   "peerDependenciesMeta": {
     "@convex-dev/eslint-plugin": {
       "optional": true
+    },
+    "eslint-plugin-better-tailwindcss": {
+      "optional": true
     }
   },
   "dependencies": {
-    "eslint-plugin-autocorrect": "^0.3.0",
-    "eslint-plugin-better-tailwindcss": "^4.11.0",
     "local-pkg": "^2.0.0"
   },
   "devDependencies": {
